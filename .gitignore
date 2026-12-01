@@ -1,0 +1,6 @@
+# Original full-resolution photos stay on this machine (2 GB+, too big for GitHub)
+website-porto/
+
+node_modules/
+.cache/
+.DS_Store

@@ -1,0 +1,173 @@
+{
+  "name": "Edo Danilyan",
+  "intro": "",
+  "contactUrl": "https://edodanilyan.com/#contact",
+  "siteUrl": "https://danilyanedo7.github.io/photography/",
+  "cname": "",
+  "photosDir": "website-porto",
+  "outDir": "docs",
+  "series": {
+    "01-Alpine-Landscapes": {
+      "cover": "678-DSC05000.jpg",
+      "home": [
+        "678-DSC05000.jpg",
+        "698-DSC05130.jpg",
+        "1239-DSC00016.jpg",
+        "1289-DSC00173.jpg"
+      ]
+    },
+    "02-Winter": {
+      "cover": "937-DSC06728.jpg",
+      "home": [
+        "937-DSC06728.jpg",
+        "256-DSC06597.jpg",
+        "912-DSC06587.jpg",
+        "943-DSC06751.jpg"
+      ]
+    },
+    "03-Java": {
+      "cover": "1-DSC02787.jpg",
+      "home": [
+        "1-DSC02787.jpg",
+        "73-DSC04702.jpg",
+        "63-DSC04513_1.jpg",
+        "85-DSC05369.jpg"
+      ]
+    },
+    "04-Autumn": {
+      "cover": "660-DSC04872.jpg",
+      "home": [
+        "660-DSC04872.jpg",
+        "138-DSC05998.jpg",
+        "213-DSC06440.jpg",
+        "204-DSC06386.jpg"
+      ]
+    },
+    "05-Golden-Hour": {
+      "cover": "776-DSC05619.jpg",
+      "home": [
+        "776-DSC05619.jpg",
+        "390-DSC09513.jpg",
+        "342-DSC07051.jpg",
+        "354-DSC07093.jpg"
+      ]
+    },
+    "06-Cities-and-Architecture": {
+      "cover": "111-DSC05840.jpg",
+      "home": [
+        "111-DSC05840.jpg",
+        "545-IMG_0118.jpg",
+        "551-IMG_0053.jpg",
+        "188-DSC06302.jpg"
+      ]
+    },
+    "07-After-Dark": {
+      "cover": "231-DSC06502.jpg",
+      "home": [
+        "231-DSC06502.jpg",
+        "954-DSC06802.jpg",
+        "260-DSC06606.jpg",
+        "263-DSC06613.jpg"
+      ]
+    },
+    "08-Parks-and-Rivers": {
+      "cover": "980-DSC07028.jpg",
+      "home": [
+        "980-DSC07028.jpg",
+        "609-20240908_101318.jpg",
+        "642-DSC04690.jpg",
+        "638-DSC04674.jpg"
+      ]
+    },
+    "09-On-the-Trail": {
+      "cover": "1096-DSC07580.jpg",
+      "home": [
+        "1096-DSC07580.jpg",
+        "724-DSC05256.jpg",
+        "1307-DSC00249.jpg",
+        "1105-DSC07623.jpg"
+      ]
+    },
+    "10-Portraits": {
+      "cover": "205-DSC06392.jpg",
+      "home": [
+        "205-DSC06392.jpg",
+        "369-DSC07503.jpg",
+        "777-DSC05635.jpg",
+        "926-DSC06682.jpg"
+      ]
+    },
+    "11-Gatherings-and-Celebrations": {
+      "cover": "41-DSC00910.jpg",
+      "home": [
+        "41-DSC00910.jpg",
+        "473-DSC03085.jpg",
+        "1365-DSC00782.jpg",
+        "397-DSC09945.jpg"
+      ]
+    },
+    "12-Animals": {
+      "cover": "228-DSC06488.jpg",
+      "home": [
+        "228-DSC06488.jpg",
+        "226-DSC06480.jpg",
+        "736-DSC05303.jpg",
+        "624-DSC04610.jpg"
+      ]
+    },
+    "13-Nature-Details": {
+      "cover": "423-DSC02218.jpg",
+      "home": [
+        "423-DSC02218.jpg",
+        "154-DSC06107.jpg",
+        "702-DSC05165.jpg",
+        "982-DSC07032.jpg"
+      ]
+    },
+    "14-Food-and-Tables": {
+      "cover": "1040-DSC07306.jpg",
+      "home": [
+        "1040-DSC07306.jpg",
+        "250-DSC06574.jpg",
+        "7-DSC04030_1.jpg",
+        "865-DSC06379.jpg"
+      ]
+    },
+    "15-Interiors-and-Museums": {
+      "cover": "1014-DSC07248.jpg",
+      "home": [
+        "1014-DSC07248.jpg",
+        "559-IMG_0152.jpg",
+        "567-IMG_0169.jpg",
+        "1013-DSC07245.jpg"
+      ]
+    },
+    "16-In-Transit": {
+      "cover": "61-DSC04509_1.jpg",
+      "home": [
+        "61-DSC04509_1.jpg",
+        "104-IMG_20220928_105156.jpg",
+        "333-DSC07010.jpg",
+        "1215-DSC09930.jpg"
+      ]
+    },
+    "17-Climbing": {
+      "cover": "481-DSC03186.jpg",
+      "home": [
+        "481-DSC03186.jpg",
+        "505-DSC03700.jpg",
+        "1413-IMG-20251005-WA0027.jpg",
+        "488-DSC03297.jpg"
+      ]
+    },
+    "18-Science-and-Work": {
+      "cover": "76-DSC04857.jpg",
+      "home": [
+        "76-DSC04857.jpg",
+        "83-DSC04953.jpg",
+        "963-DSC06885.jpg",
+        "1452-DSC01392.jpg"
+      ]
+    }
+  }
+}
